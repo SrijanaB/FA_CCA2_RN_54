@@ -68,7 +68,7 @@ The repository is intended to contain the following project files:
 
 ``` text
 Financial-Analytics-CCA/
-├── FA_CCA_R54_Analysis.ipynb
+├── FA_CCA2_SQL.ipynb
 ├── FA_CCA_R54_Snowflake.sql
 ├── FA_CCA_R54_Report.pdf
 ├── all_prices.csv
