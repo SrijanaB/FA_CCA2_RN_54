@@ -75,8 +75,6 @@ Financial-Analytics-CCA/
 └── README.md
 ```
 
-*If a filename differs in the uploaded repository, use the actual
-filename shown in GitHub.*
 
 ## Project Structure and Scope
 
